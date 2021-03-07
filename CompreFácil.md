@@ -4,6 +4,4 @@ Lucas Quental - Estudante de Ciência da Computação e Estagiário de Infraestr
 
 Amilton Costa - 
 
-Guilherme Naboa - 
-
-Contexto de Negócio:
+Contexto de Negócio: Alguém compra "Coisas" de Outro Alguém mediante a pagamento e responsabilização de entrega destas "Coisas"
