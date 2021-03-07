@@ -8,7 +8,7 @@
 
 Equipe formada por:
 
-* Lucas Quental - Estudante de Ciência da Computação e Estagiário de Infraestrutura com conhecimento de Virtual Machines, Active Directory, dentre outras ferramentas para infraestrutura e com desejo de adquirir mais experiências em cloud computing.
+* [Lucas Quental](https://github.com/lucasquental) - Estudante de Ciência da Computação e Estagiário de Infraestrutura com conhecimento de Virtual Machines, Active Directory, dentre outras ferramentas para infraestrutura e com desejo de adquirir mais experiências em cloud computing.
 
 * Amilton Costa -
 
