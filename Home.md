@@ -12,5 +12,5 @@ Equipe formada por:
 
 * Amilton Costa -
 
-Contexto de Negócio: Alguém compra "Coisas" de Outro Alguém mediante a pagamento e responsabilização de entrega destas "Coisas"
+[Sobre](https://github.com/lucasquental/CompreFacil/wiki/Sobre)
 
