@@ -14,5 +14,5 @@ Equipe formada por:
 
 OUTRAS SESSÕES:
 
-[Sobre](https://github.com/lucasquental/CompreFacil/wiki/Sobre)
+* [Sobre](https://github.com/lucasquental/CompreFacil/wiki/Sobre)
 
