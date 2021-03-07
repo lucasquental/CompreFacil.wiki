@@ -12,5 +12,6 @@ Equipe formada por:
 
 * Amilton Costa -
 
+OUTRAS SESSÕES:
 [Sobre](https://github.com/lucasquental/CompreFacil/wiki/Sobre)
 
