@@ -1,6 +1,6 @@
 **CompreFácil!**
 
-![](https://github.com/lucasquental/CompreFacil/blob/main/logo_comprefacil.png)
+![](https://github.com/lucasquental/CompreFacil/blob/main/Novo%20Projeto.jpg)
 
 **A maior plataforma de compra e venda online do Brasil!**
 
