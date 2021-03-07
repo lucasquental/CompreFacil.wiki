@@ -1,7 +1,7 @@
-**CompreFácil!
+**CompreFácil!**
+**A maior plataforma de compra e venda online do Brasil!**
 
 ***
-A maior plataforma de compra e venda online do Brasil!**
 
 Equipe formada por:
 
