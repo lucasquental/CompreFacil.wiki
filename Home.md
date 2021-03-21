@@ -15,4 +15,5 @@ Equipe formada por:
 OUTRAS SESSÕES:
 
 * [Sobre](https://github.com/lucasquental/CompreFacil/wiki/Sobre)
+* [Diagrama de Casos de Uso] (https://github.com/lucasquental/CompreFacil/blob/main/Diagrama%20de%20Casos%20de%20Uso.jpeg)
 
