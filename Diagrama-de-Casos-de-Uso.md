@@ -1,1 +1,1 @@
-![](https://github.com/lucasquental/CompreFacil/blob/main/Diagrama%20de%20Casos%20de%20Uso.jpeg)
+![](https://github.com/lucasquental/CompreFacil/blob/main/Diagrama%20de%20Caso%20de%20Uso.jpeg)
