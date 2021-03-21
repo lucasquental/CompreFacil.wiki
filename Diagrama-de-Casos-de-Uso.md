@@ -1,1 +1,1 @@
-(insira o link da imagem)
+![](https://github.com/lucasquental/CompreFacil/blob/main/Diagrama%20de%20Casos%20de%20Uso.jpeg)
