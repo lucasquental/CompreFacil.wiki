@@ -17,4 +17,4 @@ Dicionário
 
 * Produto: Classe referente ao produto a ser anunciado na plataforma, possuindo os seguintes atributos: ID Produto, Nome, Descrição, Categoria, Preço, Quantidade, Estado e Envio
 
-* Categoria: Classe encarregada de classificar os anúncios, possuindo apenas os atributos: ID Categoria e Nome.
+* Categoria: Classe encarregada de classificar os anúncios em categorias especificas, possuindo apenas os atributos: ID Categoria e Nome.
