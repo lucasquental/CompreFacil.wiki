@@ -1,6 +1,6 @@
 ![]()
 
-Dicionário
+* Dicionário
 > Cliente: Classe do comprador dos produtos que possui ID único Cliente para reconhecimento da conta e informações de cadastro que são:Nome, CPF,Forma de Pagamento, Endereço, E-mail e Telefone.
 
 > Nota Fiscal: Classe referente a finalização da compra e emissão de recibo. Possui ID próprio, informações do Cliente como: Nome, Endereço, CPF e Telefone. Também possui informações do Vendedor, sendo: Nome e CNPJ. Possui informações do Pedido: ID Produto, Quantidade, Preço Total e Frete Total.
